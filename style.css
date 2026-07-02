@@ -3,18 +3,63 @@
     padding: 0;
     list-style: none;
     text-decoration: none;
-    color: rgb(17, 17, 17);
-} 
+    color: rgb(255, 255, 255);
+    font-family: sans-serif;
+}
 
 header {
     background-color: #111;
-    padding: 0 330px;
-    display:flex;
-    justify-content: space-between;
-    align-items: center;
-  
-    a{ 
-        color: #fff;
+
+    nav {
+        width: 1200px;
+        margin: 0 auto;
+        padding: 0px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        a {
+            padding: 16px 0;
+            color: #fff;
+            font-size: 18px;
+            text-transform: capitalize;
+            letter-spacing: 1px;
+
+            &:hover {
+                color: #66f600;
+                transition: 200ms;
+            }
+        }
+
+        span {
+            a {
+                font-size: 32px;
+                font-weight: 700;
+                text-transform: uppercase;
+                letter-spacing: 2px;
+
+
+            }
+        }
+        ul {
+            display: flex;
+            gap: 40px;
+        }
+        
     }
-    
+} 
+main{
+    section {
+       background-color: #111;
+       display: flex;
+       justify-content: center;
+      
+       div {
+        width: 560px;
+
+        img {
+            width: 100%;
+        }
+      }
+    }
 }
